@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","12085","@Web End to End Tests for ADIDAS ORIGINAL","chrome","2026-12-30","passed","2026-12-30","","EndtoEndTestPO.spec.js","",""
+"","11164","End to End Tests","chrome","2026-12-30","passed","2026-12-30","","EndtoEndTestPO.spec.js","",""
+"","12741","@Web End to End Tests for ZARA COAT 3","chrome","2026-12-30","passed","2026-12-30","","EndtoEndTestPO.spec.js","",""

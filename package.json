@@ -1,0 +1,28 @@
+{
+  "name": "exceljsutil",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "APITests": "npx playwright test --grep @API",
+    "SafariNewConfig": "npx playwright test --config playwright.config1.js --project=safari",
+    "POMProject": "npx playwright test tests/EndtoEndTestPO.spec.js --config playwright.config1.js --project=chrome",
+    "POMProject_ts": "npx playwright test tests/EndtoEndTestPO.spec.ts --config playwright.config1.js --project=chrome",
+    "CucumberRegression": "npx cucumber-js features/Ecommerce.feature --exit",
+    "POMProject_az":"npx playwright test tests/EndtoEndTestPO.spec.js --config=playwright.service.config.js --workers=3"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "allure-playwright": "^3.17.0",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
